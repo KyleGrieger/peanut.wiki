@@ -1,10 +1,10 @@
 Welcome to the peanut wiki!
 
-Peanut Pi
+[Peanut Pi](https://github.com/KyleGrieger/peanut/wiki/Peanut-Pi)
 * Bill of Materials
 * Examples
 
-Peanut Nano
+[Peanut Nano](https://github.com/KyleGrieger/peanut/wiki/Peanut-Nano)
 * Bill of Materials
 * Examples
 
